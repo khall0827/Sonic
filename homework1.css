@@ -183,6 +183,98 @@ main {
     color: #FFFFFF;
 }
 
+.interactive-demo {
+    grid-column: 1 / -1;
+}
+
+.demo-control {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #D4DED8;
+}
+
+.demo-control h3 {
+    margin-top: 0;
+}
+
+.demo-button {
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 2px solid #176866;
+    border-radius: 4px;
+    background-color: #176866;
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.demo-button:hover {
+    border-color: #0D4948;
+    background-color: #0D4948;
+}
+
+#preview-color {
+    display: block;
+    width: 64px;
+    height: 44px;
+    margin-top: 8px;
+    padding: 2px;
+    border: 1px solid #52647B;
+    border-radius: 4px;
+}
+
+.color-preview {
+    margin-top: 12px;
+    padding: 16px;
+    border: 2px solid #172B4D;
+    border-radius: 4px;
+    background-color: #176866;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.idea-entry {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.idea-entry input {
+    min-height: 44px;
+    min-width: 0;
+    flex: 1 1 220px;
+    padding: 8px 10px;
+    border: 1px solid #52647B;
+    border-radius: 4px;
+    color: #172B4D;
+    font: inherit;
+}
+
+.idea-list {
+    display: grid;
+    gap: 8px;
+    padding-left: 24px;
+}
+
+.idea-list li {
+    padding-left: 4px;
+}
+
+.idea-remove {
+    min-height: 36px;
+    margin-left: 8px;
+    padding: 4px 10px;
+    border: 1px solid #A12622;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #8A1C18;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
 .site-footer {
     margin-top: 48px;
     padding: 24px 16px;

@@ -55,11 +55,45 @@
                 </article>
             </div>
         </section>
+
+        <section class="content-card interactive-demo" id="interactive-demo">
+            <h2>Interactive DOM Demo</h2>
+            <p>Try the controls to see JavaScript update this page.</p>
+
+            <div class="demo-control">
+                <h3>Project tip</h3>
+                <p id="project-tip" aria-live="polite">Click the button to see a project tip.</p>
+                <button class="demo-button" id="tip-button" type="button">Show a project tip</button>
+            </div>
+
+            <div class="demo-control">
+                <h3>Live color preview</h3>
+                <label for="preview-color">Choose a highlight color</label>
+                <input id="preview-color" type="color" value="#176866">
+                <div class="color-preview" id="color-preview" aria-label="Color preview">
+                    The preview color updates as you choose.
+                </div>
+            </div>
+
+            <div class="demo-control">
+                <h3>My idea list</h3>
+                <form id="idea-form">
+                    <label for="idea-input">Add an idea</label>
+                    <div class="idea-entry">
+                        <input id="idea-input" name="idea" type="text" maxlength="80" autocomplete="off">
+                        <button class="demo-button" type="submit">Add idea</button>
+                    </div>
+                </form>
+                <p id="idea-status" role="status" aria-live="polite"></p>
+                <ul class="idea-list" id="idea-list"></ul>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
         <p>&copy; 2026 Kristen Hall. All rights reserved. | Omaha, NE</p>
     </footer>
     <script src="project-filter.js" defer></script>
+    <script src="interactive-dom.js" defer></script>
 </body>
 </html>
