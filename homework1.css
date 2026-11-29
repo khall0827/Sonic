@@ -157,6 +157,32 @@ main {
     margin-top: 0;
 }
 
+.project-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.filter-button {
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 2px solid #176866;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #176866;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button:focus-visible,
+.filter-button[aria-pressed="true"] {
+    background-color: #176866;
+    color: #FFFFFF;
+}
+
 .site-footer {
     margin-top: 48px;
     padding: 24px 16px;
